@@ -1,0 +1,152 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+# See https://docs.github.com/get-started/getting-started-with-git/ignoring-files for more about ignoring files.
+
+# Compiled output
+/dist
+/tmp
+/out-tsc
+/bazel-out
+
+# Node
+/node_modules
+npm-debug.log
+yarn-error.log
+
+# IDEs and editors
+.idea/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history/*
+
+# Miscellaneous
+/.angular/cache
+.sass-cache/
+/connect.lock
+/coverage
+/libpeerconnection.log
+testem.log
+/typings
+
+# System files
+.DS_Store
+Thumbs.db
+
+# ================================================================
+# .gitignore — devops/ (Docker Compose & deployment configs)
+# ================================================================
+
+
+# ── SECRETS — most important section ─────────────────────────
+# These files hold real credentials for local and production.
+# Templates (.env.example, .env.prod.example) ARE committed.
+# The actual secret files are NEVER committed.
+**/application.properties
+**/application.yml
+**/application-local.properties
+**/application-local.yml
+
+# ✅ ALLOW — only contain ${ENV_VAR} placeholders, safe to commit
+!**/application-docker.properties
+!**/application-prod.properties
+
+# ── Secrets & credentials ─────────────────────────────────────
+# Environment files
+.env
+.env.local
+.env.prod
+.env.staging
+
+# Allow templates
+!.env.example
+!.env.prod.example
+!.env.staging.example
+docker-compose.override.yml
+*.pem
+*.key
+
+# ── Docker local override ─────────────────────────────────────
+# docker-compose.override.yml is a convention Docker Compose uses
+# for local machine overrides. Never commit it.
+docker-compose.override.yml
+
+
+# ── OS artefacts ─────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+
+# ── IDE ──────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.iml
+*.code-workspace
+
+
+# ── Logs ─────────────────────────────────────────────────────
+*.log
+logs/
+
+
+# ── Temp ─────────────────────────────────────────────────────
+*.tmp
+*.bak
+*.swp
+*~
+
+
+# ── SSH keys (if accidentally placed here) ───────────────────
+*.pem
+*.key
+id_rsa
+id_ed25519
+known_hosts
