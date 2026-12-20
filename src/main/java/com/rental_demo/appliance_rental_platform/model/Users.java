@@ -1,6 +1,10 @@
 package com.rental_demo.appliance_rental_platform.model;
 
 
+import com.rental_demo.appliance_rental_platform.model.enums.UserRoles;
+import jakarta.persistence.*;
+import lombok.*;
+
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.UUID;
@@ -28,16 +32,16 @@ public class Users {
     private String countryCode;
     private LocalDate dateOfBirth;
 
-    @Enumerated(EnumType.STRING)
-    private Gender gender;
-
-    @Enumerated(EnumType.STRING)
-    @Column(nullable = false)
-    private UserRole role;
-
+//    @Enumerated(EnumType.STRING)
+//    private Gender gender;
+//
     @Enumerated(EnumType.STRING)
     @Column(nullable = false)
-    private AuthProvider provider;
+    private UserRoles role;
+
+//    @Enumerated(EnumType.STRING)
+//    @Column(nullable = false)
+//    private AuthProvider provider;
 
     private String providerId;
     private String profilePhotoUrl;
