@@ -10,13 +10,14 @@ import java.time.LocalDateTime;
 import java.util.UUID;
 
 @Entity
-@Table(name = "users", indexes = @Index(name = "idx_users_role", columnList = "role"))
+@Table(name = "users", indexes = {@Index(name = "idx_users_role", columnList = "role")
+,@Index(name = "idx_users_active" , columnList = "is_active")})
 @Getter
 @Setter
 public class Users {
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
-    private UUID id;
+    private Long id;
 
     private String firstName;
     private String lastName;
@@ -32,16 +33,9 @@ public class Users {
     private String countryCode;
     private LocalDate dateOfBirth;
 
-//    @Enumerated(EnumType.STRING)
-//    private Gender gender;
-//
     @Enumerated(EnumType.STRING)
     @Column(nullable = false)
     private UserRoles role;
-
-//    @Enumerated(EnumType.STRING)
-//    @Column(nullable = false)
-//    private AuthProvider provider;
 
     private String providerId;
     private String profilePhotoUrl;
