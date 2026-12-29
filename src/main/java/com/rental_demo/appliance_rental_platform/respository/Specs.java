@@ -1,4 +1,4 @@
-package com.rental.platform.repository;
+package com.rental_demo.appliance_rental_platform.respository;
 
 import jakarta.persistence.criteria.Path;
 import org.springframework.data.jpa.domain.Specification;

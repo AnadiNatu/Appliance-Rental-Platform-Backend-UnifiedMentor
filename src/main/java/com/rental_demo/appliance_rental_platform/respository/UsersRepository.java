@@ -1,7 +1,8 @@
-package com.rental.platform.repository;
+package com.rental_demo.appliance_rental_platform.respository;
 
-import com.rental.platform.entity.Users;
 import java.util.Optional;
+
+import com.rental_demo.appliance_rental_platform.model.Users;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
 

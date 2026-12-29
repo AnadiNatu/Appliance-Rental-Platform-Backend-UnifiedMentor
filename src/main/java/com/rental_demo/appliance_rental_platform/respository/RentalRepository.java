@@ -1,9 +1,10 @@
-package com.rental.platform.repository;
+package com.rental_demo.appliance_rental_platform.respository;
 
-import com.rental.platform.entity.Rental;
-import com.rental.platform.enums.RentalStatus;
 import java.time.LocalDate;
 import java.util.List;
+
+import com.rental_demo.appliance_rental_platform.model.Rental;
+import com.rental_demo.appliance_rental_platform.model.enums.RentalStatus;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
 
