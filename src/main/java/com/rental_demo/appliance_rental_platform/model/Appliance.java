@@ -1,5 +1,9 @@
 package com.rental_demo.appliance_rental_platform.model;
 
+import com.rental_demo.appliance_rental_platform.config.BudgetTierConfig;
+import com.rental_demo.appliance_rental_platform.config.RentalPlanConfig;
+import com.rental_demo.appliance_rental_platform.model.enums.ApplianceType;
+import com.rental_demo.appliance_rental_platform.model.enums.StockStatus;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;
@@ -9,6 +13,7 @@ import org.hibernate.type.SqlTypes;
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
+import java.util.List;
 
 @Entity
 @Table(name = "appliances" , indexes = {
@@ -35,7 +40,7 @@ public class Appliance {
     private String category;
     private String subCategory;
     @Enumerated(EnumType.STRING)
-    private ApplianceType applianceType
+    private ApplianceType applianceType;
     @Column(columnDefinition = "text")
     private String setDescription;
     @Column(columnDefinition = "text")

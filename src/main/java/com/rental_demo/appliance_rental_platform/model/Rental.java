@@ -1,5 +1,6 @@
 package com.rental_demo.appliance_rental_platform.model;
 
+import com.rental_demo.appliance_rental_platform.model.enums.*;
 import jakarta.persistence.*;
 import lombok.*;
 import java.math.BigDecimal;
@@ -45,7 +46,7 @@ public class Rental {
     //PAYMENT MANAGEMENT
     @Enumerated(EnumType.STRING)
     @Column(nullable = false)
-    private PaymentStatus paymentStatus = PaymentStatus.PENDING
+    private PaymentStatus paymentStatus = PaymentStatus.PENDING;
     @Enumerated(EnumType.STRING)
     private RefundStatus refundStatus = RefundStatus.NOT_INITIATED;
 
